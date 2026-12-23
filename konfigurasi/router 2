@@ -1,0 +1,7 @@
+sys identity set name=R-1
+ip address add address=10.10.10.2/24 interface=ether1
+ip address add address=10.10.20.1/24 interface=ether2
+routing ospf instance add name=ospf-instance version=2 router-id=2.2.2.2
+routing ospf area add name=backbone area-id=0.0.0.0 instance=ospf-instance
+routing ospf interface-template add networks=10.10.10.0/24 area=backbone
+routing ospf interface-template add networks=10.10.20.0/24 area=backbone
