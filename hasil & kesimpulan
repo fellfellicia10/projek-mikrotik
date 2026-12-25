@@ -1,0 +1,19 @@
+[admin@ROUTER-1] > ping 10.10.10.3
+
+SEQ HOST         SIZE TTL TIME
+0   10.10.10.3    56  64  2ms
+1   10.10.10.3    56  64  2ms
+2   10.10.10.3    56  64  2ms
+3   10.10.10.3    56  64  2ms
+
+sent=4 received=4 packet-loss=0%
+
+[admin@ROUTER-1] > /routing ospf virtual-link print
+
+ 0 area=transit-area
+   neighbor-id=3.3.3.3
+   state=up
+
+dapat disimpulkan bahwa penggunaan tiga router MikroTik dengan metode OSPF Multi Area, Transit Area, dan Virtual Link memungkinkan terbentuknya komunikasi antarjaringan tanpa menggunakan perangkat switch. 
+Melalui konfigurasi OSPF, setiap router dapat bertukar informasi routing secara otomatis sehingga jaringan dapat saling mengenali dan menentukan jalur komunikasi. Keberhasilan konfigurasi dapat diketahui melalui status Neighbor OSPF yang mencapai Full, Virtual Link yang aktif, serta pengujian Ping yang berhasil.
+Dengan projek ini, dapat dipahami bahwa teknologi Dynamic Routing OSPF dapat membantu menghubungkan beberapa jaringan secara lebih efisien dan mempermudah pengelolaan jaringan komputer.
